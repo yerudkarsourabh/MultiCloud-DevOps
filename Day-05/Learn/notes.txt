@@ -1,0 +1,23 @@
+What Is Subscription?
+=> Subscription is nothing but component reside in a tenant or entity.
+We can have multiple subscription. Within subscription we have lot of
+Resources residing under the subscription
+
+
+ What is the difference between Job Function Role and Privileged Administrator Role?
+=>A Job Function Role defines access based on an individual's job responsibilities, such as Developer, HR, or Accountant. And less access
+
+=>A Privileged Administrator Role provides elevated permissions to manage critical resources, users, security settings, and administrative operations.
+
+Privileged roles require additional security controls because they can affect important organizational resources.
+
+
+
+• User → व्यक्तीला Access.
+• Group → Users च्या Group ला Access.
+• Service Principal → Application ला Access.
+• Managed Identity → Azure Resource ला Access.
+
+
+What is Resource Group in Azure?
+=>A resource group is a logical container that holds related Azure resource together
