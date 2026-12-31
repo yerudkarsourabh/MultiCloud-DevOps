@@ -21,6 +21,5 @@ foreach ($row in $rows) {
         az group create --name $rgName --location $location
     }
 
-    Write-Host "Resource Group created successfully."
 }
     
