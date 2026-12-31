@@ -1,0 +1,19 @@
+winget search "Visual Studio Code"
+winget show --id Microsoft.VisualStudioCode --versions
+winget install --id Microsoft.VisualStudioCode -e --version <VER>
+winget search Anysphere.Cursor
+winget show --id Anysphere.Cursor --versions
+winget install --id Anysphere.Cursor -e --version <VER>
+Download Desktop App & Antigravity IDE from https://antigravity.google/download/ (Sign in with personal Google Account).
+
+
+
+
+winget show --id Git.Git --versions
+winget install --id Git.Git
+winget show --id Python.Python
+winget install --id Python.Python
+winget install --id Microsoft.AzureCLI 
+winget install --id Amazon.AWSCLI 
+winget show --id Google.CloudSDK --version
+winget install --id Google.CloudSDK

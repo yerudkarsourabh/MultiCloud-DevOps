@@ -1,0 +1,27 @@
+IAM means Identity and Access Management.
+MFA = Multi-Factor Authentication
+
+
+
+Azure vs AWS vs GCP – Detailed Comparison
+
+Microsoft Azure
+	• Identity: Microsoft Entra ID
+	• Authorization: Azure RBAC
+	• Application hosting: Azure App Service
+	• Database: Azure SQL Database
+	• Storage: Azure Blob Storage
+	
+• Amazon AWS
+	• Identity and permissions: AWS IAM
+	• Workforce access: IAM Identity Center
+	• Application hosting: AWS Elastic Beanstalk / ECS
+	• Database: Amazon RDS
+	• Storage: Amazon S3
+	• 
+• Google Cloud (GCP)
+	• Identity: Cloud Identity
+	• Authorization: Google Cloud IAM
+	• Application hosting: App Engine / Cloud Run
+	• Database: Cloud SQL
+	• Storage: Cloud Storage
