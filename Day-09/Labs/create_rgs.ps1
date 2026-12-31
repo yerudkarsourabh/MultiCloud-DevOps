@@ -22,4 +22,5 @@ foreach ($row in $rows) {
     }
 
 }
+Write-Host "Resource Group created successfully."
     
